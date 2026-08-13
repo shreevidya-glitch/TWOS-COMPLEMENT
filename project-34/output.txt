@@ -1,0 +1,7 @@
+2'S COMPLEMENT GENERATOR - OUTPUT
+
+===== 2'S COMPLEMENT GENERATOR =====
+
+Enter binary number: 1010
+
+2's Complement = 0110
